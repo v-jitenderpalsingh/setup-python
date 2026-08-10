@@ -99233,8 +99233,7 @@ async function createPyPySymlink(pypyBinaryPath, pythonVersion) {
 async function install_pypy_installPip(pythonLocation) {
     info('Installing and updating pip');
     const pythonBinary = external_path_.join(pythonLocation, 'python');
-    await exec_exec(`${pythonBinary} -m ensurepip`);
-    await exec_exec(`${pythonLocation}/python -m pip install --upgrade pip`);
+    await exec_exec(`${pythonBinary} -m ensurepip --default-pip`);
 }
 function findRelease(releases, pythonVersion, pypyVersion, architecture, includePrerelease) {
     const options = { includePrerelease: includePrerelease };
