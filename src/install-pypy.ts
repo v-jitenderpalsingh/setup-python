@@ -177,9 +177,7 @@ async function installPip(pythonLocation: string) {
   const pythonBinary = path.join(pythonLocation, 'python');
   await exec.exec(`${pythonBinary} -m ensurepip`);
 
-  await exec.exec(
-    `${pythonLocation}/python -m pip install --ignore-installed pip`
-  );
+  await exec.exec(`${pythonLocation}/python -m pip install --upgrade pip`);
 }
 
 export function findRelease(
