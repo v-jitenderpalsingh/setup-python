@@ -178,7 +178,7 @@ async function installPip(pythonLocation: string) {
   await exec.exec(`${pythonBinary} -m ensurepip`);
 
   await exec.exec(
-    `${pythonLocation}/python -m pip install --upgrade --force-reinstall --only-binary :all: pip`
+    `${pythonBinary} -m pip install --upgrade --force-reinstall --only-binary :all: pip`
   );
 }
 

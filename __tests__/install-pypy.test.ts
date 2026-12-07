@@ -383,8 +383,9 @@ describe('installPyPy', () => {
     const pythonLocation = utils.getBinaryDirectory(
       path.join(toolDir, 'PyPy', '3.6.12', architecture)
     );
+    const pythonBinary = path.join(pythonLocation, 'python');
     expect(spyExec).toHaveBeenCalledWith(
-      `${pythonLocation}/python -m pip install --upgrade --force-reinstall --only-binary :all: pip`
+      `${pythonBinary} -m pip install --upgrade --force-reinstall --only-binary :all: pip`
     );
   });
 

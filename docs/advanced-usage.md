@@ -575,7 +575,7 @@ Caveats:
   - PyPy < 7.3.3 are not available to install on-flight.
   - If some versions are not available, you can open an issue in https://foss.heptapod.net/pypy/pypy/
 
-When downloading PyPy, the action upgrades pip using wheel distributions only. This avoids building a source distribution during setup, but does not verify the downloaded pip against a trusted hash. The action fails if no compatible wheel is available.
+When downloading PyPy, the action upgrades pip using a compatible wheel and fails if none is available.
 
 ### GraalPy
 
