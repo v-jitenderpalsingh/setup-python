@@ -575,8 +575,6 @@ Caveats:
   - PyPy < 7.3.3 are not available to install on-flight.
   - If some versions are not available, you can open an issue in https://foss.heptapod.net/pypy/pypy/
 
-When downloading PyPy, the action installs pip from a compatible wheel to avoid building it from source. Setup fails if no compatible wheel is available.
-
 ### GraalPy
 
  `setup-python` is able to download GraalPy versions from the [official GraalPy repository](https://github.com/oracle/graalpython).

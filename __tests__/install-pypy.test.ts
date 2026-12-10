@@ -385,7 +385,7 @@ describe('installPyPy', () => {
     );
     const pythonBinary = path.join(pythonLocation, 'python');
     expect(spyExec).toHaveBeenCalledWith(
-      `${pythonBinary} -m pip install --upgrade --force-reinstall --only-binary :all: pip`
+      `${pythonBinary} -m pip install --upgrade --force-reinstall pip`
     );
   });
 
