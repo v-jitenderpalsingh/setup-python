@@ -175,9 +175,9 @@ async function createPyPySymlink(
 async function installPip(pythonLocation: string) {
   core.info('Installing and updating pip');
   const pythonBinary = path.join(pythonLocation, 'python');
-  await exec.exec(`${pythonBinary}`, ['-m', 'ensurepip']);
+  await exec.exec(`"${pythonBinary}"`, ['-m', 'ensurepip']);
 
-  await exec.exec(`${pythonBinary}`, [
+  await exec.exec(`"${pythonBinary}"`, [
     '-m',
     'pip',
     'install',
