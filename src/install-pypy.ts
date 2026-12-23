@@ -182,7 +182,6 @@ async function installPip(pythonLocation: string) {
     'pip',
     'install',
     '--upgrade',
-    '--force-reinstall',
     'pip'
   ]);
 }

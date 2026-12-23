@@ -393,7 +393,6 @@ describe('installPyPy', () => {
       'pip',
       'install',
       '--upgrade',
-      '--force-reinstall',
       'pip'
     ]);
   });

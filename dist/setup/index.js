@@ -101684,7 +101684,6 @@ async function install_pypy_installPip(pythonLocation) {
         'pip',
         'install',
         '--upgrade',
-        '--force-reinstall',
         'pip'
     ]);
 }
